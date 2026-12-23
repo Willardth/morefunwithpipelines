@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "homebucketterra "
+    bucket       = "newdelonbucket"
     key          = "actions/state"
     region       = "us-east-1"
     use_lockfile = true
