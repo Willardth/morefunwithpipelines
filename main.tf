@@ -9,9 +9,9 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
+    bucket       = "homebucketterra "
     key          = "actions/state"
-    region       = "us-east-2"
+    region       = "us-east-1"
     use_lockfile = true
     encrypt      = true
   }
@@ -23,7 +23,7 @@ provider "aws" {
 }
 
 # Create a VPC
-resource "aws_vpc" "example" {
+resource "aws_vpc" "tf-actions" {
   cidr_block = "10.0.0.0/16"
 
   tags = {
